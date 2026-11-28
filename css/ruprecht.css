@@ -1,0 +1,11 @@
+/* Ruprecht pages: coal, typewriter, grumpy. */
+@font-face { font-family: "Special Elite"; src: url("../fonts/SpecialElite-Regular.ttf"); }
+@font-face { font-family: "Permanent Marker"; src: url("../fonts/PermanentMarker-Regular.ttf"); }
+:root { --coal:#111; --ash:#2a2a2a; --ember:#e25822; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--coal); color:#ddd; font-family:"Special Elite", monospace; line-height:1.55; }
+main { max-width:40rem; margin:0 auto; padding:1.2rem; }
+h1 { font-family:"Permanent Marker", cursive; color:var(--ember); font-weight:400; font-size:2rem; transform:rotate(-1.5deg); }
+.note { background:var(--ash); border:1px dashed #555; padding:1rem; margin:1rem 0; }
+.smudge { filter: blur(.4px); opacity:.9; }
+a { color:var(--ember); }

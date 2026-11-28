@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordpol-IT</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="akte.css">
+</head>
+<body>
+<noscript><main><p>Für diese Seite wird JavaScript benötigt.</p></main></noscript>
+<main id="app" class="hidden">
+  <div class="folder">
+    <div class="tab">NORDPOL-IT · INTERNES ARCHIV · VERTRAULICH</div>
+    <article class="paper" id="dossier">
+      <div class="stamp-wrap"><span class="stamp">VERTRAULICH</span></div>
+      <div class="coffee" aria-hidden="true"></div>
+      <p class="count" id="count"></p>
+      <h1 id="title"></h1>
+      <div id="body"></div>
+      <p class="next hidden" id="next"><a id="nextlink" href="#">Weiter</a></p>
+    </article>
+  </div>
+</main>
+<main id="note" class="hidden">
+  <div class="terminal">
+    <div class="term-head">NORDPOL-IT · NOTIZ · NUR FÜR MICH</div>
+    <h1 id="note-title"></h1>
+    <div id="note-body"></div>
+  </div>
+</main>
+<main id="notfound" class="hidden">
+  <div class="folder">
+    <div class="tab">NORDPOL-IT · INTERNES ARCHIV</div>
+    <article class="paper">
+      <h1>AKTE NICHT GEFUNDEN</h1>
+      <p>Diese Akte existiert nicht oder ist nicht freigegeben.</p>
+      <p><a id="backlink" href="?akte=1">Zurück zu Akte 1.</a></p>
+    </article>
+  </div>
+</main>
+<script src="../js/common.js"></script>
+<script src="data.js"></script>
+<script src="akte.js"></script>
+</body>
+</html>

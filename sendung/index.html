@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordpol-Express · Sendungsverfolgung</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="sendung.css">
+</head>
+<body class="sendung">
+<header class="nx">
+  <svg class="sled" viewBox="0 0 64 40" aria-hidden="true">
+    <rect x="22" y="6" width="9" height="9" fill="#d71920"/><rect x="33" y="10" width="8" height="8" fill="#d71920"/>
+    <rect x="12" y="16" width="38" height="12" rx="2" fill="#d71920"/>
+    <path d="M6 34 H52 Q60 34 60 28" fill="none" stroke="#d71920" stroke-width="3" stroke-linecap="round"/>
+    <path d="M18 28 V34 M44 28 V34" stroke="#d71920" stroke-width="3"/>
+  </svg>
+  <div><h1>NORDPOL-EXPRESS</h1><p>Sendungsverfolgung</p></div>
+</header>
+<div class="stripe"></div>
+<main>
+  <section class="card" id="search">
+    <form id="form" autocomplete="off" novalidate>
+      <label for="nr">Sendungsnummer</label>
+      <div class="row">
+        <input id="nr" type="text" inputmode="text" placeholder="NPX-0000-0000-0000" autocapitalize="characters" spellcheck="false">
+        <button id="go" type="submit">Sendung suchen</button>
+      </div>
+      <p class="hint">Die Nummer steht auf dem Aufkleber Ihrer Sendung.</p>
+      <p id="msg" class="msg-error" role="alert" aria-live="polite"></p>
+    </form>
+  </section>
+  <section id="result" class="hidden" aria-live="polite"></section>
+</main>
+<script src="../js/common.js"></script>
+<script src="data.js"></script>
+<script src="sendung.js"></script>
+</body>
+</html>

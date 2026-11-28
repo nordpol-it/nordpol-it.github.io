@@ -1,0 +1,21 @@
+@font-face { font-family: "Akte Type"; src: url("../fonts/SpecialElite-Regular.ttf"); }
+body { background:#8c7b62; }
+.folder { margin-top:.6rem; }
+.tab { display:inline-block; background:#c9a86a; color:#3b2c14; font-family:"Fira Mono", monospace; font-size:.7rem; padding:.35rem .7rem; border-radius:.5rem .5rem 0 0; letter-spacing:.04em; }
+.paper { position:relative; background:#f4ecd8; color:#2a2418; font-family:"Akte Type", "Fira Mono", monospace; padding:1.3rem 1.2rem 1.6rem; border:1px solid #b79f6c; box-shadow:0 2px 6px rgba(0,0,0,.35); overflow:hidden; }
+.paper h1 { font-family:"Akte Type", monospace; color:#2a2418; font-size:1.15rem; letter-spacing:.04em; margin:.2rem 0 1rem; text-transform:uppercase; }
+.count { margin:0; font-size:.8rem; color:#6b5a38; }
+.stamp-wrap { position:absolute; right:.8rem; top:.9rem; }
+.stamp { display:inline-block; border:3px solid #a4262c; color:#a4262c; padding:.1rem .45rem; font-family:"Fira Sans", sans-serif; font-weight:700; letter-spacing:.1em; font-size:.8rem; transform:rotate(-7deg); opacity:.82; }
+.coffee { position:absolute; right:-1.4rem; bottom:-1.4rem; width:6.5rem; height:6.5rem; border-radius:50%; border:.35rem solid rgba(110,72,28,.22); background:radial-gradient(circle, rgba(110,72,28,.06) 55%, rgba(110,72,28,.0) 70%); pointer-events:none; }
+.rows { display:grid; grid-template-columns:max-content 1fr; gap:.35rem .9rem; margin:.4rem 0 1rem; }
+.rows dt { color:#6b5a38; text-transform:uppercase; font-size:.75rem; padding-top:.15rem; }
+.rows dd { margin:0; }
+.paper p { margin:.5rem 0; }
+.next { margin-top:1.4rem; text-align:right; }
+.paper a { color:#7c2a1e; }
+.terminal { margin-top:1rem; background:#0b0f14; color:#7ee787; font-family:"Fira Mono", monospace; padding:1.1rem 1rem 1.4rem; border-radius:.4rem; box-shadow:0 2px 8px rgba(0,0,0,.5); }
+.terminal h1 { color:#7ee787; font-family:"Fira Mono", monospace; font-size:1rem; margin:.3rem 0 1rem; }
+.term-head { color:#58a6ff; font-size:.7rem; letter-spacing:.06em; border-bottom:1px solid #1f2a36; padding-bottom:.4rem; }
+.terminal p { margin:.7rem 0; }
+.terminal p.big { font-size:2rem; font-weight:700; letter-spacing:.35em; color:#fff; text-align:center; padding:.6rem 0; }

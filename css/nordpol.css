@@ -1,0 +1,26 @@
+/* Nordpol-IT look: calm, icy, tidy. Fonts are self-hosted, no external requests. */
+@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Fira Sans"; src: url("../fonts/FiraSans-Light.ttf"); font-weight: 300; }
+@font-face { font-family: "Fira Mono"; src: url("../fonts/FiraMono-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Fira Mono"; src: url("../fonts/FiraMono-Bold.ttf"); font-weight: 700; }
+:root { --ice:#eaf4fb; --navy:#0f2742; --blue:#1f6fb2; --line:#c5d9ea; --ink:#16212e; --warn:#b3261e; --ok:#1b7f4b; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; font-family:"Fira Sans", system-ui, sans-serif; color:var(--ink); background:var(--ice); line-height:1.5; }
+header.np { background:var(--navy); color:#fff; padding:.8rem 1rem; display:flex; align-items:center; gap:.7rem; }
+header.np .logo { width:2.2rem; height:2.2rem; image-rendering:pixelated; }
+header.np b { font-size:1.15rem; letter-spacing:.02em; }
+header.np small { display:block; font-weight:300; opacity:.8; }
+main { max-width:42rem; margin:0 auto; padding:1rem; }
+.card { background:#fff; border:1px solid var(--line); border-radius:.6rem; padding:1rem 1.1rem; margin:1rem 0; box-shadow:0 1px 2px rgba(15,39,66,.08); }
+h1,h2,h3 { color:var(--navy); line-height:1.25; }
+input[type=text], input[type=search] { width:100%; font:inherit; font-size:1.1rem; padding:.7rem .8rem; border:1px solid var(--line); border-radius:.4rem; }
+button { font:inherit; font-weight:700; padding:.7rem 1.1rem; border:0; border-radius:.4rem; background:var(--blue); color:#fff; cursor:pointer; }
+button:disabled { background:#8aa; cursor:not-allowed; }
+.msg-error { color:var(--warn); font-weight:700; }
+.msg-ok { color:var(--ok); font-weight:700; }
+.mono { font-family:"Fira Mono", ui-monospace, monospace; }
+.stamp { display:inline-block; border:2px solid var(--warn); color:var(--warn); padding:.1rem .5rem; transform:rotate(-4deg); font-weight:700; letter-spacing:.08em; }
+.hidden { display:none !important; }
+@media (max-width: 480px) { main { padding:.7rem; } .card { padding:.8rem; } }

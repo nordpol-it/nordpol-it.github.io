@@ -1,0 +1,30 @@
+/* Nordpol-Express look: yellow/red, clean sans. Original artwork, no real carrier branding. */
+body.sendung { background:#fff8d6; }
+header.nx { background:#fecb00; display:flex; align-items:center; gap:.8rem; padding:.9rem 1rem; }
+header.nx .sled { width:3.4rem; height:2.2rem; flex:none; }
+header.nx h1 { margin:0; color:#d71920; font-size:1.35rem; letter-spacing:.04em; }
+header.nx p { margin:0; color:#3a3000; font-weight:700; }
+.stripe { height:.45rem; background:#d71920; }
+label { display:block; font-weight:700; margin-bottom:.4rem; }
+.row { display:flex; gap:.6rem; flex-wrap:wrap; }
+.row input { flex:1 1 12rem; text-transform:uppercase; font-family:"Fira Mono", monospace; }
+button#go { background:#d71920; flex:0 0 auto; }
+.hint { color:#5b5030; font-size:.9rem; margin:.6rem 0 0; }
+#msg { min-height:1.4em; margin:.6rem 0 0; }
+.found { display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; }
+.found h2 { margin:0; color:#d71920; font-size:1.2rem; letter-spacing:.03em; }
+.status { background:#1b7f4b; color:#fff; font-weight:700; padding:.15rem .6rem; border-radius:1rem; }
+ol.timeline { list-style:none; margin:1rem 0 0; padding:0; position:relative; }
+ol.timeline::before { content:""; position:absolute; left:1.05rem; top:.6rem; bottom:.6rem; width:3px; background:#e6c200; }
+ol.timeline li { position:relative; padding:0 0 1.2rem 3.2rem; }
+ol.timeline .dot { position:absolute; left:0; top:0; width:2.2rem; height:2.2rem; border-radius:50%; background:#d71920; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 4px #fff; }
+ol.timeline h3 { margin:0; font-size:1.05rem; color:#1a1a1a; }
+ol.timeline time { display:block; font-size:.85rem; color:#6b5f2a; margin:.1rem 0 .3rem; font-family:"Fira Mono", monospace; }
+ol.timeline p { margin:.15rem 0; }
+ol.timeline li.warn .dot { background:#111; }
+ol.timeline li.warn .box { border:2px dashed #b3261e; background:#fff0ee; border-radius:.4rem; padding:.5rem .6rem; }
+.delivery { border-top:2px solid #fecb00; padding-top:.8rem; }
+.delivery h3 { margin:0 0 .2rem; }
+.note { background:#eaf4fb; border-left:4px solid #1f6fb2; padding:.7rem .9rem; margin-top:1rem; border-radius:.3rem; }
+.note .sig { text-align:right; font-style:italic; margin:.3rem 0 0; }
+button#go:disabled { background:#c9a9a6; cursor:not-allowed; }
