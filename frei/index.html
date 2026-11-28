@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goldenes Buch</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="frei.css">
+</head>
+<body>
+<noscript><main><p>Für diese Seite wird JavaScript benötigt.</p></main></noscript>
+<header class="np"><b>Nordpol-IT</b><small>Goldenes Buch</small></header>
+<div id="np-gate"></div>
+<main id="app" class="hidden">
+  <section id="answers" class="card hidden">
+    <h1>Noch einmal die Sicherheitsfragen</h1>
+    <p>Dieses Gerät kennt deine Antworten noch nicht. Beantworte alle fünf Fragen.</p>
+    <div id="questions"></div>
+  </section>
+  <section id="free" class="hidden">
+    <div class="status">
+      <h1 id="h1"></h1>
+      <p id="h2"></p>
+    </div>
+    <div class="rup">
+      <p id="intro"></p>
+      <p id="oh" class="oh"></p>
+      <p id="off" class="off"></p>
+    </div>
+    <article id="letter" class="letter"></article>
+    <aside class="code">
+      <p id="codelabel"></p>
+      <p id="codeword" class="codeword"></p>
+      <p id="handover"></p>
+    </aside>
+  </section>
+  <p id="fail" class="msg-error hidden">Die Sicherung passt nicht zu deinen Antworten. Bitte gib alles noch einmal ein.</p>
+</main>
+<script src="../js/common.js"></script>
+<script src="../js/flow-data.js"></script>
+<script src="../js/flow.js"></script>
+<script src="frei.js"></script>
+</body>
+</html>

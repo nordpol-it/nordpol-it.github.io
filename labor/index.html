@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordpol-Labor</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="labor.css">
+</head>
+<body>
+<header class="np"><div><b>Nordpol-Labor</b><small>Klang sichtbar machen</small></div></header>
+<main>
+  <section class="card">
+    <h1>Spektrogramm</h1>
+    <p>Dieses Werkzeug zeigt, welche Töne in einer Aufnahme wann vorkommen: Die Zeit läuft nach rechts, hohe Töne liegen oben. Die Datei wird nur in deinem Browser verarbeitet und <b>nirgends hochgeladen</b>.</p>
+    <p><label class="filebtn" for="file">Datei wählen</label>
+       <input id="file" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.aac" class="hidden-input"></p>
+    <p id="status" class="status" role="status" aria-live="polite">Noch keine Datei gewählt.</p>
+    <div id="bar" class="bar hidden"><span id="barfill"></span></div>
+  </section>
+
+  <section id="viewer" class="card hidden">
+    <div class="controls">
+      <button id="zoom-read" type="button">Lesbar</button>
+      <button id="zoom-out" type="button" aria-label="Kleiner">−</button>
+      <button id="zoom-in" type="button" aria-label="Größer">+</button>
+      <button id="zoom-fit" type="button">Ganze Aufnahme</button>
+      <label class="contrast">Kontrast <input id="contrast" type="range" min="30" max="100" value="60"></label>
+    </div>
+    <div class="plot">
+      <div id="yaxis" class="yaxis" aria-hidden="true"></div>
+      <div id="scroller" class="scroller">
+        <div id="inner" class="inner"><canvas id="canvas" aria-label="Spektrogramm"></canvas><div id="xaxis" class="xaxis" aria-hidden="true"></div></div>
+      </div>
+    </div>
+    <p class="hint">Tipp: Zeit nach rechts (Sekunden), Frequenz nach oben (kHz). Helle Flächen sind laute Töne. Wische nach links und rechts.</p>
+  </section>
+</main>
+<script src="spectro.js"></script>
+<script src="labor.js"></script>
+</body>
+</html>

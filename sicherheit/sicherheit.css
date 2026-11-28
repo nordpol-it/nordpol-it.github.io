@@ -1,0 +1,8 @@
+.np-q { margin:1rem 0 1.2rem; display:grid; grid-template-columns:1fr auto; gap:.4rem .6rem; align-items:center; }
+.np-q label { grid-column:1 / -1; font-weight:700; color:#0f2742; }
+.np-q input { grid-column:1; }
+.np-q button { grid-column:2; }
+.np-res { grid-column:1 / -1; min-height:1.3em; font-weight:700; }
+.np-res.ok { color:#1b7f4b; font-size:1.3rem; }
+.np-res.bad { color:#b3261e; }
+@media (max-width:480px){ .np-q { grid-template-columns:1fr; } .np-q button { grid-column:1; } }

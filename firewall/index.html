@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruprechts Firewall</title>
+<link rel="stylesheet" href="../css/ruprecht.css">
+<link rel="stylesheet" href="firewall.css">
+</head>
+<body>
+<main>
+  <h1>RUPRECHTS FIREWALL</h1>
+  <div id="np-gate"></div>
+  <p id="fw-loading" class="note">Der Zugang wird geladen …</p>
+
+  <div id="fw-app" class="hidden">
+    <section id="view-menu">
+      <div class="note">
+        <p>Na sieh mal einer an. Ein Schnüffler hat sich durch meine Tür gemogelt.</p>
+        <p>Meine Firewall hält dich trotzdem auf.<br>Zwei Hürden. Beide müssen fallen.</p>
+        <p>Wenn du an der ersten verzweifelst, freut mich das.<br>Wenn du an der zweiten verzweifelst, freut mich das auch.</p>
+        <p class="sign">– R.</p>
+      </div>
+
+      <article class="hurdle" id="card-flappy">
+        <h2>HÜRDE 1: FLAPPY KIPFERL <span class="badge" id="badge-flappy" aria-live="polite"></span></h2>
+        <p>Steuere das Vanillekipferl durch meine Kohlesäcke.<br>Tippen oder Leertaste: flattern.<br>Ziel: 24 Punkte, einer für jeden Tag im Dezember.</p>
+        <button type="button" data-play="flappy">Spielen</button>
+        <p class="win-line" id="line-flappy"></p>
+      </article>
+
+      <article class="hurdle" id="card-rain">
+        <h2>HÜRDE 2: GESCHENKEREGEN <span class="badge" id="badge-rain" aria-live="polite"></span></h2>
+        <p>Fang die Geschenke mit dem Schlitten.<br>Weiche meiner Kohle aus.<br>Pfeiltasten oder Finger: lenken.<br>Ziel: 50 Geschenke.</p>
+        <button type="button" data-play="rain">Spielen</button>
+        <p class="win-line" id="line-rain"></p>
+      </article>
+
+      <p id="fw-next" class="hidden"><button type="button" id="btn-next" class="next">Weiter</button></p>
+    </section>
+
+    <section id="view-game" class="hidden">
+      <div class="gamebar">
+        <button type="button" id="btn-back" class="ghost">‹ Zurück</button>
+        <span id="game-title"></span>
+      </div>
+      <div class="stage"><canvas id="game-canvas" aria-label="Spielfeld"></canvas></div>
+      <p id="game-msg" class="game-msg" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+<script src="../js/common.js"></script>
+<script src="../js/flow-data.js"></script>
+<script src="../js/flow.js"></script>
+<script src="flappy.js"></script>
+<script src="rain.js"></script>
+<script src="firewall.js"></script>
+</body>
+</html>

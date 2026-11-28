@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letzte Sicherung</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="sicherheit.css">
+</head>
+<body>
+<noscript><main><p>Für diese Seite wird JavaScript benötigt.</p></main></noscript>
+<header class="np"><b>Nordpol-IT</b><small>Letzte Sicherung</small></header>
+<div id="np-gate"></div>
+<main id="app" class="hidden">
+  <section id="locked" class="card hidden">
+    <h1>Firewall noch aktiv</h1>
+    <p>Ruprechts Firewall steht noch. Beide Hürden müssen fallen.</p>
+    <p><a id="back" href="../firewall/">Zurück zur Firewall</a></p>
+  </section>
+  <section id="quiz" class="card hidden">
+    <h1>LETZTE SICHERUNG</h1>
+    <p>Der Generalschlüssel verlangt Wissen, das nur Agenten besitzen.<br>Beantworte alle fünf Fragen.</p>
+    <div id="questions"></div>
+    <p id="done" class="msg-ok hidden">Alle fünf Antworten stimmen. Der Generalschlüssel dreht sich …</p>
+    <p><button id="next" type="button" class="hidden">Weiter</button></p>
+  </section>
+</main>
+<script src="../js/common.js"></script>
+<script src="../js/flow-data.js"></script>
+<script src="../js/flow.js"></script>
+<script src="sicherheit.js"></script>
+</body>
+</html>

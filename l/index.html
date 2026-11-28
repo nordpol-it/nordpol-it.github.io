@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordpol-Server</title>
+<link rel="stylesheet" href="../css/nordpol.css">
+<link rel="stylesheet" href="l.css">
+</head>
+<body class="srv">
+<noscript><main><p>Für diese Seite wird JavaScript benötigt.</p></main></noscript>
+<main>
+  <div class="frost" aria-hidden="true"></div>
+  <header class="srv-head">
+    <p class="srv-name">NORDPOL-SERVER</p>
+    <p class="srv-state">Goldenes Buch: <b>GESPERRT</b></p>
+  </header>
+
+  <section class="lock" aria-labelledby="lock-h">
+    <h2 id="lock-h">Ruprechts Zeitschloss<br>verriegelt das Goldene Buch in:</h2>
+    <p id="countdown" class="countdown mono" role="timer" aria-live="off">00 Tage · 00 Std · 00 Min · 00 Sek</p>
+  </section>
+
+  <form id="keyform" class="keyform" autocomplete="off">
+    <label for="key">Generalschlüssel (22 Wörter):</label>
+    <textarea id="key" rows="4" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
+    <p id="err" class="err" role="alert"></p>
+    <button id="go" type="submit">Entsperren</button>
+  </form>
+
+  <section id="ok" class="okbox hidden" aria-live="polite">
+    <p class="ok-title">ZUGANG GEWÄHRT.</p>
+    <p>Das Goldene Buch antwortet … aber Ruprecht hat eine Firewall davor gebaut.</p>
+    <p><button id="next" type="button">Weiter zur Firewall</button></p>
+  </section>
+
+  <footer class="srv-foot">Nordpol-IT · intern · nicht weitergeben</footer>
+</main>
+<script src="../js/common.js"></script>
+<script src="../js/flow-data.js"></script>
+<script src="../js/flow.js"></script>
+<script src="l.js"></script>
+<!-- Reihenfolge der Fragmente (Tag-Nummern, in Satzreihenfolge): 3-10-18-6-14-1-8-11-20-16-4-17-7-15-19-5-12-21-2-9-13-22 -->
+</body>
+</html>

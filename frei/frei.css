@@ -1,0 +1,18 @@
+@font-face { font-family: "IM Fell English"; src: url("../fonts/IMFellEnglish-Regular.ttf"); }
+@font-face { font-family: "IM Fell English"; src: url("../fonts/IMFellEnglish-Italic.ttf"); font-style: italic; }
+@font-face { font-family: "Pinyon Script"; src: url("../fonts/PinyonScript-Regular.ttf"); }
+.status { text-align:center; margin:1rem 0 .4rem; }
+.status h1 { font-size:1.5rem; letter-spacing:.08em; color:#8a6a14; margin:.2rem 0; }
+.status p { margin:0; color:#0f2742; }
+.rup { background:#111; color:#ddd; border-radius:.6rem; padding:1rem 1.2rem; margin:1rem 0; font-family:"Fira Mono", monospace; text-align:center; }
+.rup .oh { font-family:"Special Elite", monospace; font-size:2.4rem; color:#e25822; margin:.4rem 0; }
+.rup .off { opacity:.65; margin:0; }
+.letter { background:#f4ecd3; color:#2c2214; border:1px solid #cdbb8a; border-radius:.3rem; padding:1.3rem 1.2rem; margin:1.2rem 0; font-family:"IM Fell English", serif; font-size:1.15rem; line-height:1.55; box-shadow:0 1px 4px rgba(60,40,0,.2); white-space:pre-wrap; }
+.letter .sig { font-family:"Pinyon Script", cursive; font-size:1.9rem; display:block; margin-top:.6rem; white-space:normal; }
+.code { text-align:center; background:#fff; border:2px solid #8a6a14; border-radius:.6rem; padding:1rem; margin:1rem 0 2rem; }
+.code .codeword { font-family:"Fira Mono", monospace; font-weight:700; font-size:1.7rem; letter-spacing:.12em; color:#0f2742; margin:.3rem 0; word-break:break-word; }
+.np-q { margin:1rem 0 1.2rem; display:grid; grid-template-columns:1fr auto; gap:.4rem .6rem; align-items:center; }
+.np-q label { grid-column:1 / -1; font-weight:700; color:#0f2742; }
+.np-res { grid-column:1 / -1; min-height:1.3em; font-weight:700; }
+.np-res.ok { color:#1b7f4b; font-size:1.3rem; } .np-res.bad { color:#b3261e; }
+@media (max-width:480px){ .np-q { grid-template-columns:1fr; } .rup .oh { font-size:2rem; } }

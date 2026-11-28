@@ -1,0 +1,24 @@
+/* /l/ – Nordpol server login: dark, icy, calm (Nordpol-IT look). */
+body.srv { background:#08141f; color:#dbe9f5; min-height:100vh; }
+body.srv main { max-width:34rem; position:relative; }
+.frost { position:absolute; inset:0 0 auto 0; height:7rem; pointer-events:none; opacity:.35;
+  background:
+    radial-gradient(circle at 12% 30%, #7fc3ff55 0 2px, transparent 3px),
+    radial-gradient(circle at 38% 60%, #7fc3ff55 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 70% 25%, #7fc3ff55 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 70%, #7fc3ff55 0 1.5px, transparent 2.5px),
+    linear-gradient(#143a5c55, transparent); }
+.srv-head { margin:1rem 0 1.2rem; position:relative; }
+.srv-name { font-family:"Fira Mono", monospace; letter-spacing:.18em; font-weight:700; font-size:1.2rem; margin:0; color:#9fd0ff; }
+.srv-state { margin:.2rem 0 0; font-size:1.05rem; } .srv-state b { color:#ff8a7a; letter-spacing:.08em; }
+.lock { background:#0d2237; border:1px solid #1d4468; border-radius:.6rem; padding:.9rem 1rem; margin:0 0 1.2rem; }
+.lock h2 { font-size:1rem; font-weight:400; color:#b9d6ee; margin:0 0 .6rem; }
+.countdown { font-size:clamp(.82rem, 4.3vw, 1.35rem); white-space:nowrap; font-weight:700; margin:0; color:#fff; letter-spacing:.02em; word-spacing:.15em; }
+.keyform label { display:block; margin-bottom:.4rem; color:#b9d6ee; }
+.keyform textarea { width:100%; min-height:6.5rem; font:inherit; font-size:1.05rem; padding:.7rem .8rem; background:#0d2237; color:#eaf4fb; border:1px solid #2a5a85; border-radius:.45rem; resize:vertical; }
+.keyform textarea:focus { outline:2px solid #5aa9e6; outline-offset:1px; }
+.err { color:#ff8a7a; font-weight:700; min-height:1.4em; margin:.5rem 0 0; }
+.keyform button, .okbox button { background:#2f86d1; }
+.okbox { background:#0f3a2a; border:1px solid #2e8a5f; border-radius:.6rem; padding:.9rem 1rem; margin-top:1rem; }
+.ok-title { font-family:"Fira Mono", monospace; font-weight:700; letter-spacing:.12em; color:#7fe3a8; margin:0 0 .3rem; }
+.srv-foot { margin:2.2rem 0 1rem; font-size:.8rem; opacity:.6; text-align:center; }
