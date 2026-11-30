@@ -84,7 +84,7 @@
         $("viewer").classList.remove("hidden");
         render();
         $("viewer").setAttribute("data-ready", "1");
-        setStatus("Fertig: " + file.name + " (" + (p.frames * p.hop / p.sr).toFixed(1) + " Sekunden). Wische nach rechts und suche im oberen Bereich nach hellen Schriftzügen.");
+        setStatus("Fertig: " + file.name + " (" + (p.frames * p.hop / p.sr).toFixed(1) + " Sekunden). Scrolle nach rechts (mit dem Finger nach links wischen) und suche in der oberen Hälfte nach hellen Schriftzügen.");
       }).catch(function (e) {
         setStatus("Diese Datei kann der Browser nicht lesen. Speichere den Anhang als MP3 oder WAV und wähle ihn noch einmal.", true);
       });

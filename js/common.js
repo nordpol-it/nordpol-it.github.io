@@ -16,7 +16,7 @@
 
   /* normalise a typed answer: trim, lowercase, umlauts -> ae/oe/ue, sz -> ss, strip everything but a-z0-9 */
   NP.normalize = function (s) {
-    return String(s).trim().toLowerCase()
+    return String(s).normalize("NFC").trim().toLowerCase()
       .replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
       .replace(/[^a-z0-9]/g, "");
   };

@@ -13,7 +13,7 @@ body.srv main { max-width:34rem; position:relative; }
 .srv-state { margin:.2rem 0 0; font-size:1.05rem; } .srv-state b { color:#ff8a7a; letter-spacing:.08em; }
 .lock { background:#0d2237; border:1px solid #1d4468; border-radius:.6rem; padding:.9rem 1rem; margin:0 0 1.2rem; }
 .lock h2 { font-size:1rem; font-weight:400; color:#b9d6ee; margin:0 0 .6rem; }
-.countdown { font-size:clamp(.82rem, 4.3vw, 1.35rem); white-space:nowrap; font-weight:700; margin:0; color:#fff; letter-spacing:.02em; word-spacing:.15em; }
+.countdown { font-size:clamp(.7rem, 3.4vw, 1.35rem); white-space:nowrap; font-weight:700; margin:0; color:#fff; letter-spacing:.02em; word-spacing:.15em; }
 .keyform label { display:block; margin-bottom:.4rem; color:#b9d6ee; }
 .keyform textarea { width:100%; min-height:6.5rem; font:inherit; font-size:1.05rem; padding:.7rem .8rem; background:#0d2237; color:#eaf4fb; border:1px solid #2a5a85; border-radius:.45rem; resize:vertical; }
 .keyform textarea:focus { outline:2px solid #5aa9e6; outline-offset:1px; }
